@@ -23,6 +23,12 @@ path: phone2book/diagrams:
 
 ---
 
+## Screenshots/E2E
+
+path: phone2book/screens: CRUD operations
+
+---
+
 ## Technologies Used
 
 - Java 21
