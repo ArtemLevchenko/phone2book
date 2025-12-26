@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Phone2Book</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>📞 Phone2Book</h1>
+
+<input
+        type="text"
+        id="commandInput"
+        placeholder="Add to my phone book John. His phone number is 123456789"
+        style="width:70%;"
+/>
+<button onclick="sendCommand()">Send</button>
+<button onclick="fetchAllContacts()">Show All</button>
+
+<div class="response" id="responseText"></div>
+
+<table>
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Phone</th>
+    </tr>
+    </thead>
+    <tbody id="contacts"></tbody>
+</table>
+
+<div class="pagination">
+    <button onclick="prevPage()">« Previous</button>
+    <span id="pageInfo"></span>
+    <button onclick="nextPage()">Next »</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
